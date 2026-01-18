@@ -1,10 +1,10 @@
-# 📘 Frappe Framework – Beginner Learning Notes
+# Frappe Framework – Beginner Learning Notes
 
 > Written to build strong fundamentals, understand architecture, crack interviews, and contribute to open-source projects.
 
 ---
 
-## 📑 Table of Contents (Quick Navigation)
+## Table of Contents (Quick Navigation)
 
 ### Foundation
 
@@ -40,7 +40,7 @@
 
 ---
 
-## 🎯 What is Frappe?
+## What is Frappe?
 
 **Simple Definition:**
 Frappe is a full-stack, Python-based web framework that lets you build database-driven web applications (like ERPNext) without writing everything from scratch.
@@ -50,11 +50,11 @@ Frappe = ORM + REST APIs + UI Framework + Authentication + Permissions
 
 ### Frappe Does This For You:
 
-- ✅ Creates database tables automatically
-- ✅ Generates REST APIs without writing code
-- ✅ Builds web forms automatically
-- ✅ Handles authentication & permissions
-- ✅ Provides built-in security
+- 1. Creates database tables automatically
+- 2. Generates REST APIs without writing code
+- 3.  Builds web forms automatically
+- 4.  Handles authentication & permissions
+- 5.  Provides built-in security
 
 ### You Provide:
 
@@ -64,7 +64,7 @@ Frappe = ORM + REST APIs + UI Framework + Authentication + Permissions
 
 ---
 
-## 🧠 Why Companies Use Frappe
+## Why Companies Use Frappe
 
 | Feature               | Why It Matters                                        |
 | --------------------- | ----------------------------------------------------- |
@@ -78,7 +78,7 @@ Frappe = ORM + REST APIs + UI Framework + Authentication + Permissions
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 ```
 Layer          Technology
@@ -93,7 +93,7 @@ ORM            Built-in (Frappe ORM)
 
 ---
 
-## 🏗️ High-Level Architecture
+## High-Level Architecture
 
 ### Visual Flow (MOST IMPORTANT)
 
@@ -163,4 +163,37 @@ ORM            Built-in (Frappe ORM)
 
 ---
 
- 
+## The Master Concept: DocTypes
+
+###  What is a DocType?
+
+**One concept, four purposes:**
+
+```
+DocType
+  ├── Database Table (creates tabStudent)
+  ├── Web Form (renders UI)
+  ├── Python Class (business logic)
+  └── REST API (auto-endpoints)
+```
+
+### Example: Student DocType
+
+**Creates these automatically:**
+
+- 1. Table: `tabStudent` (in database)
+- 2.  Form: Web form at `/app/student`
+- 3. APIs: `/api/resource/Student`
+- 4. Permissions: Role-based access
+
+### Types of DocTypes
+
+| Type            | Purpose                  | Example                       |
+| --------------- | ------------------------ | ----------------------------- |
+| **Master**      | Permanent reference data | Student, Item, Employee       |
+| **Transaction** | Daily operations         | Order, Invoice, Leave Request |
+| **Child Table** | Nested data              | Order Items, Invoice Items    |
+| **Single**      | Only one record          | Settings, Configuration       |
+
+---
+
